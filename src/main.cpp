@@ -4,7 +4,7 @@
  *        en OpenGL 4.1 Core.
  *
  * Proyecto Final - Visualizacion Cientifica (Semestre 27-1, FCiencias UNAM)
- * Autor: Marco Antonio Hernandez Torres
+ * Autores: Hernandez Torres Marco Antonio y Morales Silva Libni Jael
  *
  * Caracteristicas principales:
  *  - Menu inicial con 3 funciones analiticas de R^2 -> R (cambiables en vivo).
